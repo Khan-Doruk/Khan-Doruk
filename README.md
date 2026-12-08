@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Dorukhan Cakir: projects orbiting (Orion, Iris, DJ, Atlas, Card Wars, Cubing, Cubing 2, Khan Nomad, Khan Studios)" width="100%">
+  <img src="assets/banner.svg" alt="Dorukhan Cakir: projects orbiting (Orion, Iris, DJ, Atlas, Card Wars, Cubing, Cubing 2, Khan Nomad, Khan Studios, NetScreen)" width="100%">
 </p>
 
 Hi, I'm Dorukhan. I'm a 4th-year Electrical Engineering student in the ITU-NJIT dual diploma program (Istanbul Technical University and New Jersey Institute of Technology), graduating in May 2027. I do research on machine learning for signals, build offline AI assistants under **OctoAI**, and make games as **Khan Studios**.
